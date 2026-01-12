@@ -1,0 +1,24 @@
+{
+  "name": "allergen-label-generator-backend-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bittoo12/Allergen-Label-Generator-Backend-Task.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bittoo12/Allergen-Label-Generator-Backend-Task/issues"
+  },
+  "homepage": "https://github.com/bittoo12/Allergen-Label-Generator-Backend-Task#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "xlsx": "^0.18.5"
+  }
+}
